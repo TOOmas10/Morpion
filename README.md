@@ -49,7 +49,7 @@ Après une première visite en ligne, les modes contre l'IA et à deux fonctionn
 
 ## Déploiement sur Vercel
 
-- Root Directory : `web`
+- Root Directory : vide (le site est à la racine du dépôt)
 - Base de données : Neon (Vercel Marketplace), qui fournit `DATABASE_URL` et `DATABASE_URL_UNPOOLED`
 - Variables à ajouter : `BETTER_AUTH_SECRET` et `BETTER_AUTH_URL` (l'adresse de production, en https)
 - Le script `vercel-build` applique les migrations (`prisma migrate deploy`) avant `next build`
